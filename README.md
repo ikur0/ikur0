@@ -1,16 +1,24 @@
-## Hi there 👋
+### Khalid Almutairi
 
-<!--
-**ikur0/ikur0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year CS student at Qassim University. Focused on **machine learning, RAG systems, and applied AI**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Currently building
+
+- **[loan-default-prediction](https://github.com/ikur0/loan-default-prediction)** — end-to-end ML system on LendingClub data. LightGBM, MLflow, FastAPI, Docker, GitHub Actions CI/CD. *In active development.*
+- **Watheeq** *(team project, separate repo)* — Django REST API with a RAG pipeline for auditing PDFs against Saudi cybersecurity frameworks. Hybrid retrieval (BM25 + FAISS), BGE cross-encoder reranking, JWT auth. Five-person team; I went back through the codebase end-to-end and can defend the full architecture in code review.
+
+#### Currently learning
+
+- Deep Learning Specialization (Andrew Ng / DeepLearning.AI)
+- Production ML practices: experiment tracking, model versioning, containerized inference, CI/CD for ML
+
+#### Stack
+
+`Python` · `LightGBM` · `scikit-learn` · `pandas` · `NumPy` · `Django` · `DRF` · `FastAPI` · `Docker` · `MLflow` · `Git` · `Linux`
+
+#### Reach me
+
+- LinkedIn: [khalidmutlaqalmutairi](https://www.linkedin.com/in/khalidmutlaqalmutairi/)
+- Looking for ML / AI / Data co-op opportunities — Summer 2026 onward, KSA or remote.
